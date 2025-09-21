@@ -1,0 +1,49 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    #main{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 20px;
+        }
+
+        #main>div{
+        text-align: center;
+            /* border: 2px solid; */
+            /* box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset; */
+        }
+
+        #main img{
+           width: 200px;
+           height: 200px;
+        }
+
+        select, input {
+            width: 300px;
+            height: 40px;
+            font-size: 15px;
+        
+        }
+        
+
+
+    </style>
+</head>
+<body>
+    <select onchange ="filterpr()">
+        <option value="">Filter By Price </option>
+        <option value="lth"> Low to High</option>
+        <option value="htl"> High to Low</option>
+    </select>
+    <input oninput ="inputData()" type="text" placeholder="search...">
+    <br>
+    <div id="main"></div>
+    <h1></h1>
+</body>
+
+<script src="./index.js"></script>
+</html>
